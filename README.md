@@ -3,6 +3,13 @@
 Este repositorio será utilizado para construir progresivamente un proyecto pedagógico sobre participación juvenil, transparencia, control ciudadano y tecnología.
 
 ## Advertencia
+Nombre del estudiante:
+
+Nombre de la plataforma: 
+Plataforma de participación juvenil 
+
+Propósito: 
+Aprender cómo la tecnología apoya ejercicios pedagógicos de participación juvenil. 
 
 Este proyecto es únicamente académico.
 
